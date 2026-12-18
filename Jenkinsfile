@@ -13,5 +13,11 @@ pipeline {
                 sh 'cat file.txt'
             }
         }
+        
+        stage('Run Python Script') {
+            steps {
+                sh 'python3 main.py'
+            }
+        }
     }
 }
